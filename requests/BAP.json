@@ -31,6 +31,34 @@
     "at": "2026-12-31T10:32:22.307Z",
     "no": 0
    }
+  },
+  {
+   "id": "XxGYjlGFIdI1",
+   "khadki": "BAP",
+   "kind": "correct",
+   "target": "BAP-1564",
+   "about": {
+    "no": "BAP-4-1564",
+    "n": "વિઠ્ઠલભાઈ",
+    "e": "Vitthalbhai",
+    "fn": "ઝવેરભાઈ",
+    "fe": "Zaverbhai"
+   },
+   "by": "haKb8P7Wihm8",
+   "at": "2026-12-31T10:32:30.366Z",
+   "status": "approved",
+   "direct": true,
+   "fix": {
+    "deceased": true
+   },
+   "old": {
+    "deceased": false
+   },
+   "decided": {
+    "by": "haKb8P7Wihm8",
+    "at": "2026-12-31T10:32:31.114Z",
+    "no": 1
+   }
   }
  ]
 }
