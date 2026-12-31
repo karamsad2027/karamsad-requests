@@ -1,0 +1,31 @@
+{
+ "members": [
+  {
+   "id": "haKb8P7Wihm8",
+   "name": "Rashesh Patel",
+   "khadki": "BHY",
+   "father": "Narendrabhai Patel",
+   "grandfather": "Ambalal Patel",
+   "mobile": "+919099932751",
+   "email": "karamsad2027@gmail.com",
+   "lang": "en",
+   "status": "approved",
+   "admin": true,
+   "reps": [],
+   "pass": "fLVimpi5Xh3T_3VQtY1uBrIm3C2EqgeaQBwRQYWuhec",
+   "v": 1,
+   "agreed": {
+    "notice": "2026-12-31",
+    "at": "2026-12-31T06:59:37.654Z"
+   },
+   "created": "2026-12-31T06:59:37.654Z",
+   "history": [
+    {
+     "at": "2026-12-31T06:59:37.654Z",
+     "by": "haKb8P7Wihm8",
+     "did": "registered"
+    }
+   ]
+  }
+ ]
+}
