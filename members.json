@@ -13,7 +13,7 @@
    "admin": true,
    "reps": [],
    "pass": "fLVimpi5Xh3T_3VQtY1uBrIm3C2EqgeaQBwRQYWuhec",
-   "v": 1,
+   "v": 2,
    "agreed": {
     "notice": "2026-12-31",
     "at": "2026-12-31T06:59:37.654Z"
@@ -25,7 +25,21 @@
      "by": "haKb8P7Wihm8",
      "did": "registered"
     }
-   ]
+   ],
+   "totp": {
+    "locked": "Ws2/X8VYXYoKMl1F.nDT9X4MDSg2tFUPB7O/DlUztJYUhAvtO8d+tMhpJ2iB+ee9TTy99b8Jas6kmozr5",
+    "last": 59956679,
+    "backup": [
+     "ikDfLZCbdESQDC8Bc1cmibwLLJCyTQF0jZ8iSY2Gkmk",
+     "8Jy_fNCYR2wdruiE5Q17GNnCNx4lWBMhDfy5H8ObbW8",
+     "TDcnOVbCbUQ96_DyjvK3f_ILFBs-weqT4ZgK4HeoXj8",
+     "LwkBFLAwidUecClCUPrWuaMZdlnVRTSCpeCHbew_1Wk",
+     "G_ybaMiteSc7jEhKgGE_7oB7HlYSy78_pNyrYjSnYSE",
+     "BBUVkxZ_C4Q9oWBPf8dde9TZpKjW2eKa-zUYjD7xESk",
+     "Dj2WE4GP5myG7oQdmD6Irch_lfT5DxuQj9zVGzkJAvk",
+     "hlGNrh2ewqOGgWhtcuYDbisP-SyOrSfgA_aHQaUmSvY"
+    ]
+   }
   }
  ]
 }
