@@ -14,9 +14,13 @@
    },
    "by": "haKb8P7Wihm8",
    "at": "2026-12-31T07:39:21.803Z",
-   "status": "pending",
+   "status": "approved",
    "fix": {
     "name_en": "Hrishik"
+   },
+   "decided": {
+    "by": "haKb8P7Wihm8",
+    "at": "2026-12-31T07:39:29.341Z"
    }
   }
  ]
