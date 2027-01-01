@@ -57,6 +57,34 @@
    "greet": "2026-12-31T12:05:01.562Z",
    "map": true,
    "person": "BHY-1517"
+  },
+  {
+   "id": "50Ge0E-JzVfk",
+   "name": "Chirag Patel",
+   "khadki": "BHY",
+   "father": "Jagdishbhai",
+   "grandfather": "Jayntibhai",
+   "mobile": "+919925023073",
+   "email": "karamsadnapatel@gmail.com",
+   "city": "Karamsad",
+   "country": "IN",
+   "lang": "en",
+   "status": "pending",
+   "reps": [],
+   "google": "106838418304708399044",
+   "v": 1,
+   "agreed": {
+    "notice": "2026-12-31.4",
+    "at": "2027-01-01T07:46:08.927Z"
+   },
+   "created": "2027-01-01T07:46:08.927Z",
+   "history": [
+    {
+     "at": "2027-01-01T07:46:08.927Z",
+     "by": "50Ge0E-JzVfk",
+     "did": "registered with google"
+    }
+   ]
   }
  ]
 }
